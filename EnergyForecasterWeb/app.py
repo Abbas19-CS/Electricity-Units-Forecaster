@@ -43,7 +43,7 @@ def build_features(payload):
     feat={
         'Household_Size':household_size,'ac_flag':ac_flag,'size_x_ac':household_size*ac_flag,
         'energy_lag1':e1,'energy_lag2':e2,'energy_lag3':e3,
-        'energy_roll_mean_3':float(np.mean(energy),'float64'),
+        'energy_roll_mean_3': float(np.mean(energy)),
         'energy_roll_std_3':float(np.std(energy,ddof=1)),
         'energy_diff_lag1_lag2':e1-e2,
         # Three-day history is the only history supplied by the UI, so use it as the expanding-mean proxy.
